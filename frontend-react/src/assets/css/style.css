@@ -1,0 +1,45 @@
+/* Import Caladea font */
+@import url('https://fonts.googleapis.com/css2?family=Caladea:wght@400;700&display=swap');
+
+body {
+    background-color: #f3f4f6; /* soft neutral gray */
+    font-family: 'Caladea', serif; /* professional serif font */
+    color: #212529; /* Bootstrap dark text */
+}
+
+.bg-light-dark {
+    background-color: #ffffff; /* clean white card */
+    border: 1px solid #d1d5db; /* subtle border for definition */
+    border-radius: 8px; /* softer card edges */
+    padding: 1rem;
+}
+
+#root {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    flex: 1;
+}
+
+/* Primary accent for buttons and highlights */
+.btn-primary {
+    background-color: #198754; /* Bootstrap success green */
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+    font-family: 'Caladea', serif;
+}
+
+.btn-primary:hover {
+    background-color: #146c43; /* darker green hover */
+}
+
+/* Secondary accent for highlights */
+.text-accent {
+    color: #0f5132; /* deep green for emphasis */
+    font-weight: 700;
+}
